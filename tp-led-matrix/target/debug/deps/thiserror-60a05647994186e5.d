@@ -1,0 +1,14 @@
+/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/deps/thiserror-60a05647994186e5.d: /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/build/thiserror-8827af4b7fd001cb/out/private.rs
+
+/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/deps/libthiserror-60a05647994186e5.rlib: /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/build/thiserror-8827af4b7fd001cb/out/private.rs
+
+/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/deps/libthiserror-60a05647994186e5.rmeta: /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/build/thiserror-8827af4b7fd001cb/out/private.rs
+
+/home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/home/jacques/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/build/thiserror-8827af4b7fd001cb/out/private.rs:
+
+# env-dep:OUT_DIR=/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/debug/build/thiserror-8827af4b7fd001cb/out

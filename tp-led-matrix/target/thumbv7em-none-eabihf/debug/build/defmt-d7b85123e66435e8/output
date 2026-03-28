@@ -1,0 +1,3 @@
+cargo:rustc-link-search=/home/jacques/Documents/Periode_3/SE02/tp-led-matrix/target/thumbv7em-none-eabihf/debug/build/defmt-d7b85123e66435e8/out
+cargo:rustc-check-cfg=cfg(c_variadic)
+cargo:rustc-check-cfg=cfg(no_cas)

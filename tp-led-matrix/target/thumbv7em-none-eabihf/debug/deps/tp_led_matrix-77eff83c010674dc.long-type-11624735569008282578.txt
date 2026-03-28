@@ -1,0 +1,1 @@
+Irqs: Binding<embassy_stm32::interrupt::typelevel::DMA1_CHANNEL5, embassy_stm32::dma::InterruptHandler<DMA1_CH5>>

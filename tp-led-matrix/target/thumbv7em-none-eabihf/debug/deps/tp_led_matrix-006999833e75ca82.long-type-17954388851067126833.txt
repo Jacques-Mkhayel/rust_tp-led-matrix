@@ -1,0 +1,2 @@
+Peri<'_, embassy_stm32::peripherals::PB7>: Binding<embassy_stm32::interrupt::typelevel::USART1, embassy_stm32::usart::InterruptHandler<embassy_stm32::peripherals::USART1>>
+Binding<embassy_stm32::interrupt::typelevel::USART1, embassy_stm32::usart::InterruptHandler<embassy_stm32::peripherals::USART1>>
